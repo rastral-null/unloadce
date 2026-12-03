@@ -9,4 +9,3 @@
 
 ## License & Upstream
 This project is forked from [Das U-Boot](https://denx.de) and is licensed under the **GNU General Public License v2.0 (GPL-2.0)**.  
-The original Das U-Boot documentation is preserved in [README.uboot](README.uboot).
